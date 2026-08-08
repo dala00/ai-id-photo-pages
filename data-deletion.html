@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>データ削除のリクエスト | AI証明写真</title>
+<style>
+  body {
+    font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+    line-height: 1.8;
+    color: #1f2937;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 16px 64px;
+  }
+  h1 { font-size: 1.5rem; border-bottom: 2px solid #2563eb; padding-bottom: 8px; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-left: 4px solid #2563eb; padding-left: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { border: 1px solid #d1d5db; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; }
+  .steps {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+  .steps ol { margin: 0; padding-left: 1.4em; }
+  a { color: #2563eb; }
+</style>
+</head>
+<body>
+<h1>データ削除のリクエスト</h1>
+
+<p>本ページは、アプリ「AI証明写真」の利用にともない開発者が保持するデータの
+削除をリクエストする方法のご案内です。</p>
+
+<h2>削除をリクエストする手順</h2>
+<div class="steps">
+  <ol>
+    <li>メールアプリで <a href="mailto:alphabrend@gmail.com?subject=%E3%83%87%E3%83%BC%E3%82%BF%E5%89%8A%E9%99%A4%E4%BE%9D%E9%A0%BC%EF%BC%88AI%E8%A8%BC%E6%98%8E%E5%86%99%E7%9C%9F%EF%BC%89">alphabrend@gmail.com</a>
+    宛に、件名「<strong>データ削除依頼(AI証明写真)</strong>」でご連絡ください。</li>
+    <li>本文に、おおよその利用時期と、購入がある場合はGoogle Playの注文番号
+    (購入時のメールに記載)をご記入ください。データの特定に使用します。</li>
+    <li>受領後、<strong>30日以内</strong>に削除を完了し、メールでご報告します。</li>
+  </ol>
+</div>
+
+<h2>削除されるデータ</h2>
+<table>
+  <tr><th>データ</th><th>内容</th></tr>
+  <tr><td>利用状況データ</td><td>匿名IDに紐づくアプリの操作イベント・分析データ(Google アナリティクス)</td></tr>
+  <tr><td>クラッシュ情報</td><td>匿名IDに紐づく不具合レポート(Firebase Crashlytics)</td></tr>
+  <tr><td>購入者データ</td><td>購入管理サービス(RevenueCat)上の購入履歴と匿名ID</td></tr>
+  <tr><td>匿名アカウント</td><td>Firebase匿名認証の識別子</td></tr>
+</table>
+
+<h2>削除されず保持されるデータ</h2>
+<table>
+  <tr><th>データ</th><th>理由・保持期間</th></tr>
+  <tr><td>Google Play上の購入記録</td><td>Googleが決済事業者として管理するもので、
+  当方からは削除できません。取り扱いはGoogleのプライバシーポリシーに従います</td></tr>
+  <tr><td>削除依頼のメール</td><td>対応記録として、対応完了から1年間保持したのち削除します</td></tr>
+</table>
+
+<h2>端末内のデータについて</h2>
+<p>生成した証明写真・元の写真・残り生成回数は、開発者のサーバーではなく
+<strong>お使いの端末内にのみ</strong>保存されています。これらは
+<strong>アプリをアンインストールすることで削除</strong>されます
+(削除リクエストは不要です)。</p>
+
+<p>データの取り扱いの詳細は
+<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+</body>
+</html>

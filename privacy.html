@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | AI証明写真</title>
+<style>
+  body {
+    font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+    line-height: 1.8;
+    color: #1f2937;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 16px 64px;
+  }
+  h1 { font-size: 1.5rem; border-bottom: 2px solid #2563eb; padding-bottom: 8px; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-left: 4px solid #2563eb; padding-left: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { border: 1px solid #d1d5db; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; }
+  ul { padding-left: 1.4em; }
+  .updated { color: #6b7280; font-size: 0.9rem; }
+  a { color: #2563eb; }
+</style>
+</head>
+<body>
+<h1>プライバシーポリシー</h1>
+<p class="updated">制定日: 2026年8月8日</p>
+
+<p>本プライバシーポリシーは、アプリ「AI証明写真」(以下「本アプリ」)における
+利用者の情報の取り扱いについて定めるものです。本アプリの開発者(以下「当方」)は、
+利用者のプライバシーを尊重し、以下のとおり情報を取り扱います。</p>
+
+<h2>1. 本アプリの概要</h2>
+<p>本アプリは、利用者が選択した写真1枚をもとに、AIが証明写真を生成する
+サービスです。アカウント登録は不要で、氏名・メールアドレス等の入力を求めることは
+ありません。</p>
+
+<h2>2. 取得する情報と利用目的</h2>
+<table>
+  <tr><th>情報</th><th>利用目的</th><th>保存先・保持期間</th></tr>
+  <tr>
+    <td>写真および調整指示テキスト</td>
+    <td>証明写真の生成のためにのみ使用します</td>
+    <td>当方のサーバーには保存されません(生成処理中のみ扱い、処理後は保持しません)。
+    生成処理のため下記のAI事業者(OpenAI)に送信されます</td>
+  </tr>
+  <tr>
+    <td>匿名ID(Firebase匿名認証により発行される識別子)</td>
+    <td>生成APIの利用認証、購入情報との紐づけ、お問い合わせ対応</td>
+    <td>アカウント削除依頼まで保持</td>
+  </tr>
+  <tr>
+    <td>アプリの利用状況(操作イベント、画面表示、機種・OS情報、
+    IPアドレスから推定されるおおよその地域)</td>
+    <td>アプリの改善のための分析(Google アナリティクス)</td>
+    <td>最大14か月</td>
+  </tr>
+  <tr>
+    <td>クラッシュ情報(エラー内容、端末の状態)</td>
+    <td>不具合の調査・修正(Firebase Crashlytics)</td>
+    <td>90日間</td>
+  </tr>
+  <tr>
+    <td>購入情報(購入した商品、Google Playの購入トークン)</td>
+    <td>購入の検証と生成回数の付与(RevenueCat / Google Play)</td>
+    <td>サービス提供に必要な期間。クレジットカード情報等の決済情報は
+    Google Playが処理し、当方は取得しません</td>
+  </tr>
+</table>
+<p>本アプリは広告を表示せず、広告IDを取得しません。位置情報の権限も使用しません。</p>
+
+<h2>3. 写真の取り扱いについて</h2>
+<ul>
+  <li>写真は証明写真の生成のためにのみ使用され、それ以外の目的には使用しません。</li>
+  <li>当方のサーバーに写真が保存されることはありません。</li>
+  <li>生成処理のため、写真と調整指示はAI事業者(OpenAI, L.L.C.)のAPIに送信されます。
+  OpenAIは不正利用監視のため入力データを一定期間(最大30日程度)保持することが
+  ありますが、AIの学習には使用されません。</li>
+  <li>生成された証明写真、元の写真、残り生成回数は<strong>利用者の端末内にのみ</strong>
+  保存されます。アプリをアンインストールすると削除され、機種変更時に引き継ぐことは
+  できません。</li>
+</ul>
+
+<h2>4. 外部サービス(委託先)</h2>
+<p>本アプリは以下の外部サービスを利用しています。いずれも当方の指示に基づいて
+データを処理する事業者であり、当方がこれら以外の第三者に利用者の情報を提供・販売
+することはありません。</p>
+<ul>
+  <li>Google Firebase(認証・生成API・分析・クラッシュレポート):
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">プライバシーポリシー</a></li>
+  <li>OpenAI(画像生成):
+  <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">プライバシーポリシー</a></li>
+  <li>RevenueCat(購入管理):
+  <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">プライバシーポリシー</a></li>
+</ul>
+
+<h2>5. セキュリティ</h2>
+<p>すべての通信はHTTPS(TLS)で暗号化されています。</p>
+
+<h2>6. データの削除</h2>
+<p>当方が保持する利用者に関するデータ(分析データ・クラッシュ情報・購入者データ)の
+削除を希望される場合は、<a href="./data-deletion.html">データ削除のリクエスト</a>の
+手順に従ってご連絡ください。</p>
+
+<h2>7. 本ポリシーの変更</h2>
+<p>本ポリシーの内容は、法令の変更やアプリの機能追加に応じて改定されることが
+あります。重要な変更がある場合は、本ページおよびストア掲載情報でお知らせします。</p>
+
+<h2>8. お問い合わせ</h2>
+<p>本ポリシーおよび利用者情報の取り扱いに関するお問い合わせは、以下の連絡先まで
+お願いします。</p>
+<p>メール: <a href="mailto:alphabrend@gmail.com">alphabrend@gmail.com</a></p>
+
+</body>
+</html>
